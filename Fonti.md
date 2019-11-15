@@ -3,4 +3,4 @@ Benvenuto alle fonti di MIPS32assembly!
 
 #####  [Instruction Set di Assembly MIPS](https://en.wikipedia.org/wiki/MIPS_architecture#Instruction_formats)
 
-#####  [Instruction Set di Assembly x86](https://en.wikipedia.org/wiki/X86_assembly_language instruction set x86 spiegato)
+#####  [Instruction Set di Assembly x86](https://en.wikipedia.org/wiki/X86_assembly_language)
