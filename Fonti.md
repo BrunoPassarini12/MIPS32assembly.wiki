@@ -9,3 +9,5 @@ L'emulatore da noi utilizzato è [questo](https://cpulator.01xz.net/?sys=mipsr5)
 [Instruction Set di Assembly x86](https://en.wikipedia.org/wiki/X86_assembly_language)
 
 Link su [Quora](https://www.quora.com/What-is-difference-between-X86-assembly-language-and-MIPS-assembly-language)
+
+[Cose interessanti sul MIPS](http://www.marcofb.net/main/guida_assembler.html)
