@@ -1,3 +1,3 @@
 L'Assembly MIPS è un Assembly RISC (Reduced Instruction Set Computer) ed è per questo adatto a macchine semplici o per sviluppare un programma con un compito specifico -anche se complesso- proprio perché ha un set di istruzioni limitato.
-Con esso si ha accesso diretto ai registri (che sono 32, come in x86 -anche se ne ha meno general purpose).
+Con esso si ha accesso diretto ai registri (che sono 32, come in x86 -anche se ne ha meno general purpose).&nbsp;
 L'Assembly x86, al contrario, è un Assembly CISC (Complex Instruction Set Computer), perciò il suo set ha migliaia di istruzioni. Una caratteristica particolare di tale linguaggio è che non tutte le istruzioni sono implementate sull'hardware (con il MIPS sì, invece).
