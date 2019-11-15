@@ -1,14 +1,12 @@
-|       |            |   |   |   |   |   |   |   |   |   |
-|------:|-----------:|--:|--:|--:|---|---|---|---|---|---|
-|  ADD  | Rd, Rs, Rt |   |   |   |   |   |   |   |   |   |
-|  ADDI |            |   |   |   |   |   |   |   |   |   |
-| ADDIU |            |   |   |   |   |   |   |   |   |   |
-| ADDUC |            |   |   |   |   |   |   |   |   |   |
-|  CLO  |            |   |   |   |   |   |   |   |   |   |
-|  CLZ  |            |   |   |   |   |   |   |   |   |   |
-|   LA  |            |   |   |   |   |   |   |   |   |   |
-|   LI  |            |   |   |   |   |   |   |   |   |   |
-|  LUI  |            |   |   |   |   |   |   |   |   |   |
-|  MOVE |            |   |   |   |   |   |   |   |   |   |
-
-![MIPS Istruzioni](https://user-images.githubusercontent.com/57496283/68953958-483a0300-07c3-11ea-9cd9-6abb58ad47a0.png)
+LEGENDA:
+RD = DESTINATION REGISTER
+RS, RT = SOURCE OPERAND REGISTERS
+RA = RETURN ADDRESS REGISTER (R31)
+PC = PROGRAM COUNTER
+ACC = 64-BIT ACCUMULATOR
+LO, HI = ACCUMULATOR LOW (ACC31:0) AND HIGH (ACC63:32) PARTS
+± = SIGNED OPERAND OR SIGN EXTENSION
+∅ = UNSIGNED OPERAND OR ZERO EXTENSION
+:: = CONCATENATION OF BIT FIELDS
+R2 = MIPS32 RELEASE 2 INSTRUCTION
+DOTTED = ASSEMBLER PSEUDO-INSTRUCTION
