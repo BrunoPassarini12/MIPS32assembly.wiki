@@ -40,3 +40,12 @@ DOTTED = ASSEMBLER PSEUDO-INSTRUCTION
 | SUB RD, RS, RT | RD = RS – RT (OVERFLOW TRAP) |
 | MUL RD, RS, RT | RD = RSxRT                   |
 | DIV RS, RT     | LO = RS / RT; ΗΙ = RS MOD RT |
+
+
+
+| Logical        | Operations   |
+|----------------|--------------|
+| AND RD, RS, RT | RD = RS & RT |
+| OR RD, RS, RT  | RD = RS | RT |
+| XOR RD, RS, RT | RD = RS ⊕ RT |
+| NOT RD, RS     | RD = ~RS     |
