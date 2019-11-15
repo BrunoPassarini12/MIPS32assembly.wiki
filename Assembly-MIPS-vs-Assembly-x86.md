@@ -1,1 +1,3 @@
-Welcome to the MIPS32assembly wiki!
+L'Assembly MIPS è un Assembly RISC (Reduced Instruction Set Computer) ed è per questo adatto a macchine semplici o per sviluppare un programma con un compito specifico -anche se complesso- proprio perché ha un set di istruzioni limitato.
+L'Assembly x86, al contrario, è un Assembly CISC (Complex Instruction Set Computer), perciò il suo set ha migliaia di istruzioni.
+And a special characteristic of those languages is that not all of the instructions are implemented on hardware. They have a special layer of software , the microcode, that is responsible to convert a complex instruction, that is a instruction that is part of their set that isn’t implemented on hardware, in instructions that are implemented physically to return the expected result.
