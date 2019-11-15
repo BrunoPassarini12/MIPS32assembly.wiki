@@ -43,9 +43,15 @@ DOTTED = ASSEMBLER PSEUDO-INSTRUCTION
 
 
 
-| Logical        | Operations   |
+| LOGICAL        | OPERATIONS   |
 |----------------|--------------|
 | AND RD, RS, RT | RD = RS & RT |
 | OR RD, RS, RT  | RD = RS | RT |
 | XOR RD, RS, RT | RD = RS ⊕ RT |
 | NOT RD, RS     | RD = ~RS     |
+
+
+| SHIFT              |                   |
+|--------------------|-------------------|
+| SLL RD, RS, SHIFT5 | RD = RS << SHIFT5 |
+| SRA RD, RS, SHIFT5 | RD = RS>> SHIFT5  |
