@@ -12,6 +12,7 @@ Benvenuto alle fonti di MIPS32assembly!
 
  * Assembly MIPS:
 
-    1. [Instruction Set di Assembly x86](https://en.wikipedia.org/wiki/X86_assembly_language)
+    1. [Instruction Set di Assembly x86 (Wikipedia)](https://en.wikipedia.org/wiki/X86_assembly_language)
+    2. [Instruction Set di Assembly x86](https://www.cs.virginia.edu/~evans/cs216/guides/x86.html)
 
  * Link su [Quora](https://www.quora.com/What-is-difference-between-X86-assembly-language-and-MIPS-assembly-language)
