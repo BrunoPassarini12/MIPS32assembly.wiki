@@ -140,7 +140,7 @@ Ci sono sempre tre operandi, dei quali uno è il registro in cui viene memorizza
 
 #### AND
 
-| LOGICAL | OPERATIONS |
+| LOGICAL |            |
 |:-------:|------------|
 |   AND   | reg, reg   |
 |   AND   | reg, mem   |
@@ -150,7 +150,7 @@ Ci sono sempre tre operandi, dei quali uno è il registro in cui viene memorizza
 
 #### OR
 
-| LOGICAL | OPERATIONS |
+| LOGICAL |            |
 |:-------:|------------|
 |    OR   | reg, reg   |
 |    OR   | reg, mem   |
@@ -160,10 +160,17 @@ Ci sono sempre tre operandi, dei quali uno è il registro in cui viene memorizza
 
 #### XOR
 
-| LOGICAL | OPERATIONS |
+| LOGICAL |            |
 |:-------:|------------|
 |   XOR   | reg, reg   |
 |   XOR   | reg, mem   |
 |   XOR   | mem, reg   |
 |   XOR   | reg, con   |
 |   XOR   | mem, con   |
+
+#### NOT
+
+| LOGICAL |     |
+|:-------:|-----|
+|   NOT   | reg |
+|   NOT   | mem |
