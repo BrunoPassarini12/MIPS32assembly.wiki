@@ -42,6 +42,13 @@ DOTTED = ASSEMBLER PSEUDO-INSTRUCTION
 | MUL RD, RS, RT | RD = RSxRT                   |
 | DIV RS, RT     | LO = RS / RT; ΗΙ = RS MOD RT |
 
+
+Nell'operazione di somma gli operandi possono essere solo indirizzi di registri di sistema (i quali possono contenere costanti o variabili).
+Nell'Assembly MIPS non c'è l'operazione mov, per cui è necessario (ad esempio) muovere t1 in t0 facendo una add
+	add $t0, $zero, $t1
+(poiché facendo l'add il risultato viene memorizzato nel primo operando)
+
+
 #### Esempio add, move
 
 .global _start 
@@ -78,3 +85,7 @@ _start:
 |     ADD    | mem, reg     |
 |     ADD    | reg, con     |
 |     ADD    | mem, con     |
+
+
+Nell'operazione di somma gli operandi possono essere: qualunque registro, 
+un indirizzo di memoria o una costante.
