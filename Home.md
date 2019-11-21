@@ -51,6 +51,8 @@ Nell'Assembly MIPS non c'è l'operazione mov, per cui è necessario (ad esempio)
 
 (poiché facendo l'add il risultato viene memorizzato nel primo operando).
 
+La stessa cosa che succede con l'operazione add avviene con la sub, ovviamente però facendo la sottrazione e non la sommma.
+
 
 #### Esempio add, move
 
@@ -91,3 +93,5 @@ _start:
 
 
 Nell'operazione di somma gli operandi possono essere: un registro, un indirizzo di memoria o una costante.
+
+La stessa cosa che succede con l'operazione add avviene con la sub, ovviamente però facendo la sottrazione e non la sommma.
