@@ -96,9 +96,9 @@ La divisione ha solo due operandi, perché il risultato di essa viene memorizzat
 | SLL RD, RS, SHIFT5 | RD = RS << SHIFT5 |
 | SRA RD, RS, SHIFT5 | RD = RS>> SHIFT5  |
 
-### X86
+### x86
 
-### LEGENDA X86:
+### LEGENDA x86:
 
 <img width="360" alt="Cattura" src="https://user-images.githubusercontent.com/57752010/69348769-030c4a00-0c77-11ea-856a-3bc3647b23fe.PNG">
 
