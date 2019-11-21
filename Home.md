@@ -42,15 +42,17 @@ DOTTED = ASSEMBLER PSEUDO-INSTRUCTION
 | MUL RD, RS, RT | RD = RSxRT                   |
 | DIV RS, RT     | LO = RS / RT; ΗΙ = RS MOD RT |
 
-.global _start  #Esempio add, move
+## Esempio add, move
+
+.global _start 
 
 _start:	
 
-		add $t1, $zero, 4
+		add $t1, $zero, 4    #Uso l'add per fare il mov
 
-		add $t2, $zero, 4
+		add $t2, $zero, 4    #Uso l'add per fare il mov
 
-		add $t0, $t2, $t1 
+		add $t0, $t2, $t1    #Un add vero e proprio
 
 
 
