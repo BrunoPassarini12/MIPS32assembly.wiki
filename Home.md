@@ -34,7 +34,7 @@ R2 = MIPS32 RELEASE 2 INSTRUCTION
 DOTTED = ASSEMBLER PSEUDO-INSTRUCTION
 
 
-| Arithmetic     | Operations                   |
+| ARITHMETIC     | OPERATIONS                   |
 |----------------|------------------------------|
 | ADD RD, RS, RT | RD = RS + RT (OVERFLOW TRAP) |
 | SUB RD, RS, RT | RD = RS – RT (OVERFLOW TRAP) |
