@@ -33,6 +33,7 @@ R2 = MIPS32 RELEASE 2 INSTRUCTION
 
 DOTTED = ASSEMBLER PSEUDO-INSTRUCTION
 
+###### MIPS
 
 | ARITHMETIC     | OPERATIONS                   |
 |----------------|------------------------------|
@@ -55,3 +56,7 @@ DOTTED = ASSEMBLER PSEUDO-INSTRUCTION
 |--------------------|-------------------|
 | SLL RD, RS, SHIFT5 | RD = RS << SHIFT5 |
 | SRA RD, RS, SHIFT5 | RD = RS>> SHIFT5  |
+
+###### X86
+
+ADD <reg>, <mem>
