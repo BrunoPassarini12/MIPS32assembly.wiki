@@ -126,8 +126,7 @@ La stessa cosa che succede con l'operazione add avviene con la sub, ovviamente p
 Ci sono sempre tre operandi, dei quali uno è il registro in cui viene memorizzato il risultato.
 
 ### IDIV
-| ARITHMETIC   |
-|:----:|-------|
-| idiv | reg32 |
-|------|-------|
-| idiv | mem   |
+| ARITHMETIC|       |
+|:------ --:|-------|
+| idiv      | reg32 |
+| idiv      | mem   |
