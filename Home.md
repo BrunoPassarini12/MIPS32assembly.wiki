@@ -124,3 +124,10 @@ La stessa cosa che succede con l'operazione add avviene con la sub, ovviamente p
 |    IMUL    | reg32, mem, con   |
 
 Ci sono sempre tre operandi, dei quali uno è il registro in cui viene memorizzato il risultato.
+
+### IDIV
+| ARITHMETIC   |
+|:----:|-------|
+| idiv | reg32 |
+|------|-------|
+| idiv | mem   |
