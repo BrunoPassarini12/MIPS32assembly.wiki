@@ -138,3 +138,32 @@ Ci sono sempre tre operandi, dei quali uno è il registro in cui viene memorizza
 |    IDIV    | reg32 |
 |    IDIV    |  mem  |
 
+#### AND
+
+| LOGICAL | OPERATIONS |
+|:-------:|------------|
+|   AND   | reg, reg   |
+|   AND   | reg, mem   |
+|   AND   | mem, reg   |
+|   AND   | reg, con   |
+|   AND   | mem, con   |
+
+#### OR
+
+| LOGICAL | OPERATIONS |
+|:-------:|------------|
+|    OR   | reg, reg   |
+|    OR   | reg, mem   |
+|    OR   | mem, reg   |
+|    OR   | reg, con   |
+|    OR   | mem, con   |
+
+#### XOR
+
+| LOGICAL | OPERATIONS |
+|:-------:|------------|
+|   XOR   | reg, reg   |
+|   XOR   | reg, mem   |
+|   XOR   | mem, reg   |
+|   XOR   | reg, con   |
+|   XOR   | mem, con   |
