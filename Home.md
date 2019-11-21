@@ -91,7 +91,13 @@ _start:
 |     ADD    | reg, con     |
 |     ADD    | mem, con     |
 
-
 Nell'operazione di somma gli operandi possono essere: un registro, un indirizzo di memoria o una costante.
 
 La stessa cosa che succede con l'operazione add avviene con la sub, ovviamente però facendo la sottrazione e non la sommma.
+
+| ARITHMETIC |                   |
+|:----------:|-------------------|
+|    IMUL    | reg32, reg32      |
+|    IMUL    | reg32, mem        |
+|    IMUL    | reg32, reg32, con |
+|    IMUL    | reg32, mem, con   |
