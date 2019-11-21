@@ -62,7 +62,7 @@ DOTTED = ASSEMBLER PSEUDO-INSTRUCTION
 | ARITHMETIC |              |
 |:----------:|--------------|
 |     ADD    | reg, reg     |
-|     ADD    | <reg>, <mem> |
-|     ADD    | <mem>, <reg> |
-|     ADD    | <reg>, <con> |
-|     ADD    | <mem>, <con> |
+|     ADD    | reg, mem     |
+|     ADD    | mem, reg     |
+|     ADD    | reg, con     |
+|     ADD    | mem, con     |
