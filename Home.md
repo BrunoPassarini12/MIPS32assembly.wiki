@@ -98,6 +98,10 @@ La divisione ha solo due operandi, perché il risultato di essa viene memorizzat
 
 ### X86
 
+### LEGENDA X86:
+
+<img width="360" alt="Cattura" src="https://user-images.githubusercontent.com/57752010/69348769-030c4a00-0c77-11ea-856a-3bc3647b23fe.PNG">
+
 #### ADD
 
 | ARITHMETIC |              |
@@ -132,4 +136,3 @@ Ci sono sempre tre operandi, dei quali uno è il registro in cui viene memorizza
 |    IDIV    | reg32 |
 |    IDIV    |  mem  |
 
-<img width="360" alt="Cattura" src="https://user-images.githubusercontent.com/57752010/69348769-030c4a00-0c77-11ea-856a-3bc3647b23fe.PNG">
