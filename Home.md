@@ -66,7 +66,11 @@ _start:
 
 		add $t0, $t2, $t1    #Un add vero e proprio
 
+La moltiplicazione tra interi ha nome mul. 
 
+Ci sono tre operandi: la moltiplicazione avviene tra il secondo e il terzo, il risultato di essa viene memorizzato nel primo (che deve quindi obbligatoriamente essere un registro).
+
+Il terzo operando deve, invece, sempre essere una costante.
 
 | LOGICAL        | OPERATIONS   |
 |----------------|--------------|
