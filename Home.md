@@ -52,6 +52,8 @@ Nell'Assembly MIPS non c'è l'operazione mov, per cui è necessario (ad esempio)
 
 (poiché facendo l'add il risultato viene memorizzato nel primo operando).
 
+### SUB
+
 La stessa cosa che succede con l'operazione add avviene con la sub, ovviamente però facendo la sottrazione e non la sommma.
 
 
@@ -71,15 +73,17 @@ _start:
 
 La moltiplicazione tra interi ha nome mul. 
 
-Ci sono tre operandi: la moltiplicazione avviene tra il secondo e il terzo, il risultato di essa viene memorizzato nel primo (che deve quindi obbligatoriamente essere un registro).
+Ci possono essere due operandi, nel quale caso il risultato va salvato nel registro.
 
-Il terzo operando deve, invece, sempre essere una costante.
+Nel caso in cui gli operandi sono 3: la moltiplicazione avviene tra il secondo e il terzo, il risultato di essa viene memorizzato nel primo (che deve quindi obbligatoriamente essere un registro).
+
+Il terzo operando deve, invece, essere sempre una costante.
 
 | LOGICAL        | OPERATIONS   |
 |----------------|--------------|
 | AND RD, RS, RT | RD = RS & RT |
 | OR RD, RS, RT  | RD = RS | RT |
-| XOR RD, RS, RT | RD = RS ⊕ RT |
+| XOR RD, RS, RT | RD = RS ⊕ RT|
 | NOT RD, RS     | RD = ~RS     |
 
 
@@ -106,9 +110,13 @@ Nell'operazione di somma gli operandi possono essere: un registro, un indirizzo 
 
 La stessa cosa che succede con l'operazione add avviene con la sub, ovviamente però facendo la sottrazione e non la sommma.
 
+### IMUL
+
 | ARITHMETIC |                   |
 |:----------:|-------------------|
 |    IMUL    | reg32, reg32      |
 |    IMUL    | reg32, mem        |
 |    IMUL    | reg32, reg32, con |
 |    IMUL    | reg32, mem, con   |
+
+Ci sono sempre tre operandi, dei quali uno è il registro in cui viene memorizzato il risultato.
