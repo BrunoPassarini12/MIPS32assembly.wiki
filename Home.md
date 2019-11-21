@@ -45,11 +45,11 @@ DOTTED = ASSEMBLER PSEUDO-INSTRUCTION
 
 Nell'operazione di somma gli operandi possono essere solo indirizzi di registri di sistema (i quali possono contenere costanti o variabili).
 
-Nell'Assembly MIPS non c'è l'operazione mov, per cui è necessario (ad esempio) muovere t1 in t0 facendo una add
+Nell'Assembly MIPS non c'è l'operazione mov, per cui è necessario (ad esempio) muovere t1 in t0 facendo una add:
 
 	add $t0, $zero, $t1
 
-(poiché facendo l'add il risultato viene memorizzato nel primo operando)
+(poiché facendo l'add il risultato viene memorizzato nel primo operando).
 
 
 #### Esempio add, move
@@ -90,4 +90,4 @@ _start:
 |     ADD    | mem, con     |
 
 
-Nell'operazione di somma gli operandi possono essere: qualunque registro, un indirizzo di memoria o una costante.
+Nell'operazione di somma gli operandi possono essere: un registro, un indirizzo di memoria o una costante.
