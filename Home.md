@@ -69,7 +69,7 @@ _start:
 
 		add $t0, $t2, $t1    #Un add vero e proprio
 
-### MUL
+#### MUL
 
 La moltiplicazione tra interi ha nome mul. 
 
@@ -79,7 +79,7 @@ Nel caso in cui gli operandi sono 3: la moltiplicazione avviene tra il secondo e
 
 Il terzo operando deve, invece, essere sempre una costante.
 
-### DIV
+#### DIV
 
 La divisione ha solo due operandi, perché il risultato di essa viene memorizzato nel registro LO e il modulo della divisione intera nel registro HI.
 
@@ -98,7 +98,7 @@ La divisione ha solo due operandi, perché il risultato di essa viene memorizzat
 
 ### X86
 
-### ADD
+#### ADD
 
 | ARITHMETIC |              |
 |:----------:|--------------|
@@ -110,11 +110,11 @@ La divisione ha solo due operandi, perché il risultato di essa viene memorizzat
 
 Nell'operazione di somma gli operandi possono essere: un registro, un indirizzo di memoria o una costante.
 
-### SUB
+#### SUB
 
 La stessa cosa che succede con l'operazione add avviene con la sub, ovviamente però facendo la sottrazione e non la sommma.
 
-### IMUL
+#### IMUL
 
 | ARITHMETIC |                   |
 |:----------:|-------------------|
@@ -125,7 +125,7 @@ La stessa cosa che succede con l'operazione add avviene con la sub, ovviamente p
 
 Ci sono sempre tre operandi, dei quali uno è il registro in cui viene memorizzato il risultato.
 
-### IDIV
+#### IDIV
 
 | ARITHMETIC |       |
 |:----------:|-------|
