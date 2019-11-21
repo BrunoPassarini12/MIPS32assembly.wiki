@@ -79,6 +79,8 @@ Nel caso in cui gli operandi sono 3: la moltiplicazione avviene tra il secondo e
 
 Il terzo operando deve, invece, essere sempre una costante.
 
+La moltiplicazione 4x4 ha risultato 10, poiché esso è in rappresentazione esadecimale.
+
 #### DIV
 
 La divisione ha solo due operandi, perché il risultato di essa viene memorizzato nel registro LO e il modulo della divisione intera nel registro HI.
