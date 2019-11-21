@@ -42,6 +42,12 @@ DOTTED = ASSEMBLER PSEUDO-INSTRUCTION
 | MUL RD, RS, RT | RD = RSxRT                   |
 | DIV RS, RT     | LO = RS / RT; ΗΙ = RS MOD RT |
 
+.global _start  #Esempio add, move
+_start:	
+		add $t1, $zero, 4
+		add $t2, $zero, 4
+		add $t0, $t2, $t1 
+
 
 
 | LOGICAL        | OPERATIONS   |
