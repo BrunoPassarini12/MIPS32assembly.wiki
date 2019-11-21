@@ -138,6 +138,8 @@ Ci sono sempre tre operandi, dei quali uno è il registro in cui viene memorizza
 |    IDIV    | reg32 |
 |    IDIV    |  mem  |
 
+E' uguale per MIPS e x86.
+
 #### AND
 
 | LOGICAL |            |
