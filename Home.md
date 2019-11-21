@@ -59,10 +59,10 @@ DOTTED = ASSEMBLER PSEUDO-INSTRUCTION
 
 ### X86
 
-|    ARITHMETIC    |
-|------------------|
-| ADD <reg>, <reg> |
-| ADD <reg>, <mem> |
-| ADD <mem>, <reg> |
-| ADD <reg>, <con> |
-| ADD <mem>, <con> |
+| ARITHMETIC |              |
+|:----------:|--------------|
+|     ADD    | <reg>, <reg> |
+|     ADD    | <reg>, <mem> |
+|     ADD    | <mem>, <reg> |
+|     ADD    | <reg>, <con> |
+|     ADD    | <mem>, <con> |
