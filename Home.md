@@ -35,13 +35,14 @@ DOTTED = ASSEMBLER PSEUDO-INSTRUCTION
 
 ### MIPS
 
+### ADD
+
 | ARITHMETIC     | OPERATIONS                   |
 |----------------|------------------------------|
 | ADD RD, RS, RT | RD = RS + RT (OVERFLOW TRAP) |
 | SUB RD, RS, RT | RD = RS – RT (OVERFLOW TRAP) |
 | MUL RD, RS, RT | RD = RSxRT                   |
 | DIV RS, RT     | LO = RS / RT; ΗΙ = RS MOD RT |
-
 
 Nell'operazione di somma gli operandi possono essere solo indirizzi di registri di sistema (i quali possono contenere costanti o variabili).
 
@@ -54,7 +55,7 @@ Nell'Assembly MIPS non c'è l'operazione mov, per cui è necessario (ad esempio)
 La stessa cosa che succede con l'operazione add avviene con la sub, ovviamente però facendo la sottrazione e non la sommma.
 
 
-#### Esempio add, move
+##### Esempio add, move
 
 .global _start 
 
@@ -65,6 +66,8 @@ _start:
 		add $t2, $zero, 4    #Uso l'add per fare il mov
 
 		add $t0, $t2, $t1    #Un add vero e proprio
+
+### MUL
 
 La moltiplicazione tra interi ha nome mul. 
 
@@ -87,6 +90,8 @@ Il terzo operando deve, invece, sempre essere una costante.
 
 ### X86
 
+### ADD
+
 | ARITHMETIC |              |
 |:----------:|--------------|
 |     ADD    | reg, reg     |
@@ -96,6 +101,8 @@ Il terzo operando deve, invece, sempre essere una costante.
 |     ADD    | mem, con     |
 
 Nell'operazione di somma gli operandi possono essere: un registro, un indirizzo di memoria o una costante.
+
+### SUB
 
 La stessa cosa che succede con l'operazione add avviene con la sub, ovviamente però facendo la sottrazione e non la sommma.
 
